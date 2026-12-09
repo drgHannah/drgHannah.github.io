@@ -18,27 +18,58 @@
   preview={delauny2.png},
 }
 
-
-@article{kaltheuner2026neu,
-  title={Neu-PiG: Neural Preconditioned Grids for Fast Dynamic Surface Reconstruction on Long Sequences},
-  author={Kaltheuner, Julian and Droege, Hannah and Plack, Markus and Stotko, Patrick and Klein, Reinhard},
-  journal={arXiv preprint arXiv:2602.22212},
+@article{vafaei2026stitch,
+  title={STITCH: Structure Tensor Informed Topologically Coherent Hair Reconstruction},
+  author={Vafaei, Alireza and Spindler, Jan and Droege, Hannah and Plack, Markus and Stotko, Patrick and Klein, Reinhard},
+  journal={Computer Graphics Forum},
   year={2026},
-  abstract={Temporally consistent surface reconstruction of dynamic 3D objects from unstructured point cloud data remains challenging, especially for very long sequences. Existing methods either optimize deformations incrementally, risking drift and requiring long runtimes, or rely on complex learned models that demand category-specific training. We present Neu-PiG, a fast deformation optimization method based on a novel preconditioned latent-grid encoding that distributes spatial features parameterized on the position and normal direction of a keyframe surface. Our method encodes entire deformations across all time steps at various spatial scales into a multi-resolution latent grid, parameterized by the position and normal direction of a reference surface from a single keyframe. This latent representation is then augmented for time modulation and decoded into per-frame 6-DoF deformations via a lightweight multilayer perceptron (MLP). To achieve high-fidelity, drift-free surface reconstructions in seconds, we employ Sobolev preconditioning during gradient-based training of the latent space, completely avoiding the need for any explicit correspondences or further priors. Experiments across diverse human and animal datasets demonstrate that Neu-PiG outperforms state-the-art approaches, offering both superior accuracy and scalability to long sequences while running at least 60x faster than existing training-free methods and achieving inference speeds on the same order as heavy pretrained models.},
+  pages={e70640},
+  doi={10.1111/cgf.70640},
+  publisher={Wiley Online Library},
+  preview={stitch.png},
+  html={https://doi.org/10.1111/cgf.70640},
+  abstract={Reconstructing hair from multi-view observations is challenging due to self-occlusion, complex strand topology, and ambiguous local orientations. We propose a sparse hierarchical reconstruction framework that preserves directional ambiguity using structure tensors. A boundary-driven propagation strategy extends reliable surface observations into occluded regions through coherent helical continuation. Consensus-based disambiguation and cross-view orientation regularization enable globally consistent strand reconstruction. Experiments demonstrate improved structural coherence and strand-level fidelity for complex and highly occluded hairstyles.}
+}
+
+@inproceedings{schulz2027tac,
+  title={TAC-4DGS: Trajectory-Aware Compression for Rate-Distortion Optimized 4D Gaussian Splatting},
+  author={Schulz, Stefan and Edelstein, Fernando and Droege, Hannah and Klein, Reinhard and Plack, Markus},
+  booktitle={IEEE/CVF Winter Conference on Applications in Computer Vision (WACV)},
+  year={2027},
+  preview={tac4dgs.webp},
+  html={https://cg.cs.uni-bonn.de/publications/schulz-2027-tac},
+  abstract={We introduce TAC-4DGS, a trajectory-aware compression method for dynamic 4D Gaussian Splatting. Our approach improves quantization by reparameterizing trajectory attributes through adaptive logarithmic companding, inter-frame delta rotation coding, and reference-frame position subtraction. These transformations improve codebook training and remove predictable temporal redundancy. Experiments demonstrate average bitstream reductions of 41.9 percent on N3V and 33.8 percent on Technicolor compared to state-of-the-art 4DGS compression methods, while maintaining comparable rendering quality. The approach requires no modifications to the underlying rendering pipeline.}
+}
+
+
+@inproceedings{kaltheuner2026neu,
+  title={{Neu-PiG}: Neural Preconditioned Grids for Fast Dynamic Surface Reconstruction on Long Sequences},
+  author={Kaltheuner, Julian and Droege, Hannah and Plack, Markus and Stotko, Patrick and Klein, Reinhard},
+  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  pages={36539--36549},
+  year={2026},
+  organization={IEEE},
+  abstract={Temporally consistent surface reconstruction of dynamic 3D objects from unstructured point cloud data remains challenging, especially for very long sequences. Existing methods either optimize deformations incrementally, risking drift and requiring long runtimes, or rely on complex learned models that demand category-specific training. We present Neu-PiG, a fast deformation optimization method based on a novel preconditioned latent-grid encoding that distributes spatial features parameterized on the position and normal direction of a keyframe surface. Our method encodes entire deformations across all time steps at various spatial scales into a multi-resolution latent grid, parameterized by the position and normal direction of a reference surface from a single keyframe. This latent representation is then augmented for time modulation and decoded into per-frame 6-DoF deformations via a lightweight multilayer perceptron (MLP). To achieve high-fidelity, drift-free surface reconstructions in seconds, we employ Sobolev preconditioning during gradient-based training of the latent space, completely avoiding the need for any explicit correspondences or further priors. Experiments across diverse human and animal datasets demonstrate that Neu-PiG outperforms state-of-the-art approaches, offering both superior accuracy and scalability to long sequences while running at least 60x faster than existing training-free methods and achieving inference speeds on the same order as heavy pretrained models.},
   preview={neupig.png},
   code={https://github.com/vc-bonn/neu-pig},
-  html = {https://arxiv.org/pdf/2602.22212},
+  html={https://cg.informatik.uni-bonn.de/publications/kaltheuner-2026-neu}
 }
 
-@article{juttner2025yesnt,
+@inproceedings{juttner2025yesnt,
   title={Yesnt: Are Diffusion Relighting Models Ready for Capture Stage Compositing? A Hybrid Alternative to Bridge the Gap},
-  author={J{\"u}ttner, Elisabeth and Krath, Leona and Korfhage, Stefan and Droege, Hannah and Hullin, Matthias B and Plack, Markus},
-  journal={arXiv preprint arXiv:2510.23494},
-  year={2026},
+  author={J{\"u}ttner, Elisabeth and Pfeifer, Janelle and Krath, Leona and Korfhage, Stefan and Droege, Hannah and Hullin, Matthias B and Plack, Markus},
+  booktitle={Pattern Recognition (ICPR 2026)},
+  series={Lecture Notes in Computer Science},
+  volume={16816},
+  pages={545--559},
+  year={2027},
+  publisher={Springer Nature Switzerland},
+  address={Cham},
+  doi={10.1007/978-3-032-31666-0_36},
   preview={yesnt.png},
-  html = {https://ejuet.github.io/yesnt/},
+  html={https://ejuet.github.io/yesnt/},
   abstract={Volumetric video relighting is essential for bringing captured performances into virtual worlds, but current approaches struggle to deliver temporally stable, production-ready results. Diffusion-based intrinsic decomposition methods show promise for single frames, yet suffer from stochastic noise and instability when extended to sequences, while video diffusion models remain constrained by memory and scale. We propose a hybrid relighting framework that combines diffusion-derived material priors with temporal regularization and physically motivated rendering. Our method aggregates multiple stochastic estimates of per-frame material properties into temporally consistent shading components, using optical-flow-guided regularization. For indirect effects such as shadows and reflections, we extract a mesh proxy from Gaussian Opacity Fields and render it within a standard graphics pipeline. Experiments on real and synthetic captures show that this hybrid strategy achieves substantially more stable relighting across sequences than diffusion-only baselines, while scaling beyond the clip lengths feasible for video diffusion. These results indicate that hybrid approaches, which balance learned priors with physically grounded constraints, are a practical step toward production-ready volumetric video relighting.}
-}
+} 
 
 @article{geiping2020inverting,
   title={Inverting Gradients-How Easy is it to Break Privacy in Federated Learning?},
